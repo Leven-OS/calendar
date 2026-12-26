@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Calendar
+Name[cs]=Kalendář
+Comment=Events, birthdays and reminders
+Comment[cs]=Události, narozeniny a připomenutí
+Keywords=event;reminder;birthday;appointment;meeting;
+Keywords[cs]=událost;připomenutí;narozeniny;schůzka;diář;termín;
+Icon=office-calendar
+Exec=leven-calendar %u
+MimeType=text/calendar;x-scheme-handler/webcal;x-scheme-handler/webcals;
+Categories=Qt;Office;Calendar;
+StartupNotify=true
