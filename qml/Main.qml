@@ -25,7 +25,14 @@ AppWindow {
         const v = shown.chosenOne
         adjustment.populate(z || { label: "", allDay: true, od: Lanes.atStart(v), do: Lanes.atStart(v), recurrence: 0, remind: 360 })
     }
-    function reveal(u) { if (u.link) preview.reveal(u); else adjustment.populate(Calendar.assignment(u.uid, u.original)) }
+    function reveal(u) { preview.reveal(u) }
+    function erase(u) {
+        // Repeating events ask which ones in the form
+        if (Calendar.assignment(u.uid, u.original).recurrence !== 0) { edit(u); return }
+        const error = Calendar.erase(u.uid, u.original, false)
+        if (error) message.error(error); else notify(qsTr("Deleted: %1").arg(u.label))
+    }
+    function edit(u) { adjustment.populate(Calendar.assignment(u.uid, u.original)) }
     function write() { shouldRevealDay = true; panel.write() }
     function move(u, days, minutes) {
         const z = Calendar.assignment(u.uid, u.original), offset = d => new Date(d.getFullYear(), d.getMonth(), d.getDate() + days, d.getHours(), d.getMinutes() + minutes)
@@ -148,7 +155,7 @@ AppWindow {
         onAccepted: Calendar.openFile(selectedFile)
     }
     Adjustment { id: adjustment; onDone: (co, label) => window.notify((co === "added" ? qsTr("Added: %1") : co === "erased" ? qsTr("Deleted: %1") : qsTr("Saved: %1")).arg(label)) }
-    Preview { id: preview }
+    Preview { id: preview; onConfirmed: window.edit(u); onWantsErase: u => window.erase(u) }
     AddLink { id: addLink; onDone: label => message.notify(qsTr("Added: %1").arg(label)) }
     LinkEdit { id: linkEdit; onUnavailable: text => message.error(text); onRemoved: label => message.notify(qsTr("Removed: %1").arg(label), qsTr("Undo"), () => Calendar.restoreLink()) }
     Upload { onDone: text => window.notify(text); onUnavailable: text => message.error(text) }

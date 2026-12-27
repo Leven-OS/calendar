@@ -127,6 +127,11 @@
   <message><source>Untitled</source><translation>Bez názvu</translation></message>
   <message><source>Close</source><translation>Zavřít</translation></message>
   <message><source>From the calendar “%1”. You can change it only where the calendar comes from.</source><translation>Z kalendáře „%1“. Změnit se dá jen tam, odkud kalendář pochází.</translation></message>
+  <message><source>Edit</source><translation>Upravit</translation></message>
+  <message><source>Share</source><translation>Sdílet</translation></message>
+  <message><source>Delete</source><translation>Smazat</translation></message>
+  <message><source>Send to %1</source><translation>Poslat do: %1</translation></message>
+  <message><source>Copy as text</source><translation>Kopírovat jako text</translation></message>
 </context>
 <context><name>AddLink</name>
   <message><source>Add a calendar from a link</source><translation>Přidat kalendář z odkazu</translation></message>

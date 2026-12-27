@@ -15,4 +15,4 @@ endif()
 apps(calendar CalendarApp
     FILES src/main.cpp src/calendar-window.cpp src/calendar-window.h
     QML qml/Main.qml qml/ShownMonth.qml qml/MonthView.qml qml/MonthSheet.qml qml/WeekView.qml qml/WeekSheet.qml qml/EventChip.qml qml/DayPanel.qml qml/CalendarsMenu.qml qml/lanes.js qml/List.qml qml/Adjustment.qml qml/DayOption.qml qml/TimeField.qml qml/Upload.qml qml/WhenWhere.qml qml/Preview.qml qml/AddLink.qml qml/LinkEdit.qml
-    LIBRARIES events downloading)
+    LIBRARIES services events downloading)
