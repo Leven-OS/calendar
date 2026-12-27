@@ -47,7 +47,7 @@ Item {
                 onTapped: { cast.small_calendar.chosenOne = popupWindow.dayDate; cast.day(popupWindow.dayDate, popupWindow) }
             }
             Rectangle { visible: popupWindow.isToday; x: 5; y: 5; width: Math.max(26, number.implicitWidth + 12); height: 26; radius: Tokens.radiusS; color: Tokens.fill }
-            TextLabel { id: number; x: popupWindow.isToday ? 5 + (Math.max(26, implicitWidth + 12) - implicitWidth) / 2 : 10; y: 5; height: 26; verticalAlignment: Text.AlignVCenter; styleName: popupWindow.isToday ? "emphasis" : "text"; color: popupWindow.isToday ? Tokens.onFill : Tokens.text; text: popupWindow.dayDate.getDate() }
+            TextLabel { id: number; x: popupWindow.isToday ? 5 + (Math.max(26, implicitWidth + 12) - implicitWidth) / 2 : 10; y: 5; height: 26; verticalAlignment: Text.AlignVCenter; styleName: popupWindow.isToday ? "emphasis" : "text"; color: popupWindow.isToday ? Tokens.fillText : Tokens.text; text: popupWindow.dayDate.getDate() }
             Column {
                 x: 4; y: 34; width: parent.width - 8; spacing: 2
                 TextLabel { visible: text !== ""; x: 6; width: parent.width - 8; height: 20; verticalAlignment: Text.AlignVCenter; styleName: "male"; elide: Text.ElideRight; text: popupWindow.holiday }
