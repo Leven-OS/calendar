@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import QtQuick
 import Design
+import Design.Core
 import CalendarApp.Core
 
 Item {
@@ -11,7 +12,8 @@ Item {
     signal day(date when, Item kde)
     signal calendarEvent(var u)
     readonly property date first: new Date(small_calendar.year, small_calendar.month, 1)
-    readonly property date beginning: new Date(small_calendar.year, small_calendar.month, 1 - (first.getDay() - Qt.locale().firstDayOfWeek + 7) % 7)
+    readonly property int weekStart: Settings.firstDayOfWeek > 0 ? Settings.firstDayOfWeek : Qt.locale().firstDayOfWeek
+    readonly property date beginning: new Date(small_calendar.year, small_calendar.month, 1 - (first.getDay() - weekStart + 7) % 7)
     readonly property int weekCount: Math.ceil((Math.round((first - beginning) / 86400000) + new Date(small_calendar.year, small_calendar.month + 1, 0).getDate()) / 7)
     readonly property var days: { Calendar.version; return Calendar.days(beginning, new Date(beginning.getFullYear(), beginning.getMonth(), beginning.getDate() + 41)) }
     readonly property int breadth: Math.floor((width - 6 * between) / 7)
@@ -22,7 +24,7 @@ Item {
     Row {
         id: head
         height: 28; spacing: cast.between
-        Repeater { model: 7; TextLabel { required property int index; width: cast.breadth; height: 28; leftPadding: 10; verticalAlignment: Text.AlignVCenter; styleName: "male"; text: Qt.locale().standaloneDayName((Qt.locale().firstDayOfWeek + index) % 7, Locale.LongFormat); elide: Text.ElideRight } }
+        Repeater { model: 7; TextLabel { required property int index; width: cast.breadth; height: 28; leftPadding: 10; verticalAlignment: Text.AlignVCenter; styleName: "male"; text: Qt.locale().standaloneDayName((cast.weekStart + index) % 7, Locale.LongFormat); elide: Text.ElideRight } }
     }
     Repeater {
         model: cast.weekCount * 7
