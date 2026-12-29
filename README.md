@@ -18,6 +18,15 @@ Translations are in `translations/` folders; texts in code are English.
 ## Depends on
 [design](https://github.com/Leven-OS/design) (elements and colours), [platform](https://github.com/Leven-OS/platform) (`calendar`).
 
+## Install
+Ubuntu 26.04. Download `leven-calendar` from [Releases](https://github.com/Leven-OS/calendar/releases) and `leven-design` from [design](https://github.com/Leven-OS/design/releases), then:
+
+```bash
+sudo apt install ./leven-design_*.deb ./leven-calendar_*.deb
+```
+
+Flatpak: no: the panel shows the same calendars, which a sandboxed app would keep to itself.
+
 ## Build and test
 Ubuntu 26.04 with Qt 6 and KF6.
 
