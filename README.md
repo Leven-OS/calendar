@@ -2,6 +2,8 @@
 
 Calendar with reminders. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Calendar](docs/screenshot.png)
+
 ## What it does
 - Month view and list, repeating events, reminders
 - Calendars added from a link (read only)
