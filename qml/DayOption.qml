@@ -8,7 +8,7 @@ TextButton {
     property date den
     property string label
     signal chosenCount(date den)
-    text: den.toLocaleDateString(Qt.locale(), "ddd d. M. yyyy")
+    text: den.toLocaleDateString(Qt.locale(), qsTr("ddd M/d/yyyy"))
     hintLabel: label + ": " + text
     onTapped: { month.year = den.getFullYear(); month.month = den.getMonth(); month.chosenOne = den; card.open_up() }
     Form {

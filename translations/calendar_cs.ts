@@ -23,20 +23,13 @@
   <message><source>Added: %1</source><translation>Přidáno: %1</translation></message>
   <message><source>Deleted: %1</source><translation>Smazáno: %1</translation></message>
   <message><source>Saved: %1</source><translation>Uloženo: %1</translation></message>
-</context>
-<context><name>CalendarEvent</name>
-  <message><source>Untitled</source><translation>Bez názvu</translation></message>
-</context>
-<context><name>BigMonth</name>
-  <message numerus="yes"><source>%n event(s)</source><translation><numerusform>%n událost</numerusform><numerusform>%n události</numerusform><numerusform>%n událostí</numerusform></translation></message>
-  <message numerus="yes"><source>and %n more</source><translation><numerusform>a %n další</numerusform><numerusform>a %n další</numerusform><numerusform>a %n dalších</numerusform></translation></message>
-</context>
-<context><name>DayCard</name>
-  <message><source>New event, for example Dentist 14:30</source><translation>Nová událost, třeba Zubař 14:30</translation></message>
-  <message><source>%1, all day. You will be reminded the day before.</source><translation>%1, celý den. Připomene se den předem.</translation></message>
-  <message><source>%1 from %2 to %3. You will be reminded an hour before.</source><translation>%1 od %2 do %3. Připomene se hodinu předem.</translation></message>
-  <message><source>More options</source><translation>Další možnosti</translation></message>
-  <message><source>Add</source><translation>Přidat</translation></message>
+  <message><source>Moved to %1</source><translation>Přesunuto: %1</translation></message>
+  <message><source>Previous week</source><translation>Předchozí týden</translation></message>
+  <message><source>Next week</source><translation>Další týden</translation></message>
+  <message><source>Coming days</source><translation>Další dny</translation></message>
+  <message><source>Week</source><translation>Týden</translation></message>
+  <message><source>Day overview (Alt+P)</source><translation>Přehled dne (Alt+P)</translation></message>
+  <message><source>dddd, MMMM d</source><translation>dddd d. MMMM</translation></message>
 </context>
 <context><name>List</name>
   <message><source>Today, %1</source><translation>Dnes, %1</translation></message>
@@ -47,6 +40,11 @@
   <message><source>Nothing planned</source><translation>Nic v plánu</translation></message>
   <message><source>Try a shorter word or a part of the name.</source><translation>Zkuste kratší slovo nebo jen část názvu.</translation></message>
   <message><source>Add an event with the New event button.</source><translation>Událost přidáte tlačítkem Nová událost.</translation></message>
+  <message><source>dddd, MMMM d</source><translation>dddd d. MMMM</translation></message>
+  <message><source>dddd, MMMM d, yyyy</source><translation>dddd d. MMMM yyyy</translation></message>
+  <message><source>today</source><translation>dnes</translation></message>
+  <message><source>tomorrow</source><translation>zítra</translation></message>
+  <message><source>all day</source><translation>celý den</translation></message>
 </context>
 <context><name>Adjustment</name>
   <message><source>New event</source><translation>Nová událost</translation></message>
@@ -127,11 +125,17 @@
 </context>
 <context><name>WhenWhere</name>
   <message><source>Untitled</source><translation>Bez názvu</translation></message>
+  <message><source>dddd, MMMM d, yyyy</source><translation>dddd d. MMMM yyyy</translation></message>
 </context>
 <context><name>Preview</name>
   <message><source>Untitled</source><translation>Bez názvu</translation></message>
   <message><source>Close</source><translation>Zavřít</translation></message>
   <message><source>From the calendar “%1”. You can change it only where the calendar comes from.</source><translation>Z kalendáře „%1“. Změnit se dá jen tam, odkud kalendář pochází.</translation></message>
+  <message><source>Edit</source><translation>Upravit</translation></message>
+  <message><source>Share</source><translation>Sdílet</translation></message>
+  <message><source>Delete</source><translation>Smazat</translation></message>
+  <message><source>Send to %1</source><translation>Poslat do: %1</translation></message>
+  <message><source>Copy as text</source><translation>Kopírovat jako text</translation></message>
 </context>
 <context><name>AddLink</name>
   <message><source>Add a calendar from a link</source><translation>Přidat kalendář z odkazu</translation></message>
@@ -158,5 +162,46 @@
   <message><source>Loading…</source><translation>Načítá se…</translation></message>
   <message><source>Update now</source><translation>Obnovit teď</translation></message>
   <message><source>Remove from here</source><translation>Odebrat odsud</translation></message>
+</context>
+<context><name>DayOption</name>
+  <message><source>ddd M/d/yyyy</source><translation>ddd d. M. yyyy</translation></message>
+</context>
+<context><name>EventChip</name>
+  <message><source>Untitled</source><translation>Bez názvu</translation></message>
+</context>
+<context><name>WeekSheet</name>
+  <message><source>Untitled</source><translation>Bez názvu</translation></message>
+  <message><source>dddd, MMMM d</source><translation>dddd d. MMMM</translation></message>
+</context>
+<context><name>MonthSheet</name>
+  <message numerus="yes"><source>%n event(s)</source><translation><numerusform>%n událost</numerusform><numerusform>%n události</numerusform><numerusform>%n událostí</numerusform></translation></message>
+  <message numerus="yes"><source>and %n more</source><translation><numerusform>a %n další</numerusform><numerusform>a %n další</numerusform><numerusform>a %n dalších</numerusform></translation></message>
+  <message><source>dddd, MMMM d</source><translation>dddd d. MMMM</translation></message>
+</context>
+<context><name>CalendarsMenu</name>
+  <message><source>Calendar settings</source><translation>Nastavení kalendáře</translation></message>
+  <message><source>Add from a link</source><translation>Přidat z odkazu</translation></message>
+  <message><source>Add from a file</source><translation>Přidat ze souboru</translation></message>
+</context>
+<context><name>DayPanel</name>
+  <message><source>Untitled</source><translation>Bez názvu</translation></message>
+  <message><source>today</source><translation>dnes</translation></message>
+  <message><source>tomorrow</source><translation>zítra</translation></message>
+  <message><source>yesterday</source><translation>včera</translation></message>
+  <message numerus="yes"><source>in %n day(s)</source><translation><numerusform>za %n den</numerusform><numerusform>za %n dny</numerusform><numerusform>za %n dní</numerusform></translation></message>
+  <message numerus="yes"><source>%n day(s) ago</source><translation><numerusform>před %n dnem</numerusform><numerusform>před %n dny</numerusform><numerusform>před %n dny</numerusform></translation></message>
+  <message><source>in %1 min</source><translation>za %1 min</translation></message>
+  <message><source>in %1 h %2 min</source><translation>za %1 h %2 min</translation></message>
+  <message><source>in %1 h</source><translation>za %1 h</translation></message>
+  <message><source>Nothing planned</source><translation>Nic v plánu</translation></message>
+  <message><source>until %1</source><translation>do %1</translation></message>
+  <message><source>After that</source><translation>Potom</translation></message>
+  <message><source>All day. You will be reminded the day before.</source><translation>Celý den. Připomene den předem.</translation></message>
+  <message><source>%1 to %2. You will be reminded an hour before.</source><translation>%1 až %2. Připomene hodinu předem.</translation></message>
+  <message><source>Write for example Dentist 14:30</source><translation>Napište třeba „Zubař 14:30“</translation></message>
+  <message><source>More options</source><translation>Další možnosti</translation></message>
+  <message><source>New event</source><translation>Nová událost</translation></message>
+  <message><source>MMMM d</source><translation>d. MMMM</translation></message>
+  <message><source>M/d</source><translation>d. M.</translation></message>
 </context>
 </TS>
