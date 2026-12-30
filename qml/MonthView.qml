@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import QtQuick
 import Design
+import Design.Core
 
 // Months scroll as one long sheet, the week two months share stays in place
 Item {
@@ -41,7 +42,7 @@ Item {
     Row {
         id: head
         height: 36
-        Repeater { model: 7; TextLabel { required property int index; width: view.width / 7; height: 36; leftPadding: 13; verticalAlignment: Text.AlignVCenter; styleName: "quiet"; elide: Text.ElideRight; text: Qt.locale().standaloneDayName((Qt.locale().firstDayOfWeek + index) % 7, view.width > 770 ? Locale.LongFormat : Locale.ShortFormat) } }
+        Repeater { model: 7; TextLabel { required property int index; width: view.width / 7; height: 36; leftPadding: 13; verticalAlignment: Text.AlignVCenter; styleName: "quiet"; elide: Text.ElideRight; text: Qt.locale().standaloneDayName(((Settings.firstDayOfWeek || Qt.locale().firstDayOfWeek) + index) % 7, view.width > 770 ? Locale.LongFormat : Locale.ShortFormat) } }
     }
     Item {
         anchors { top: head.bottom; left: parent.left; right: parent.right; bottom: parent.bottom }
