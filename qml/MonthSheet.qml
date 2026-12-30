@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import QtQuick
 import Design
+import Design.Core
 import CalendarApp.Core
 import "lanes.js" as Lanes
 
@@ -17,7 +18,7 @@ Item {
     signal calendarEvent(var u)
     signal moved(var u, int days)
     signal write()
-    readonly property date beginning: { const p = new Date(year, month, 1); return Lanes.add(p, -(p.getDay() - Qt.locale().firstDayOfWeek + 7) % 7) }
+    readonly property date beginning: { const p = new Date(year, month, 1); return Lanes.add(p, -(p.getDay() - (Settings.firstDayOfWeek || Qt.locale().firstDayOfWeek) + 7) % 7) }
     readonly property int weekCount: Math.ceil((Lanes.between(beginning, new Date(year, month + 1, 0)) + 1) / 7)
     readonly property real cell: width / 7
     readonly property bool airy: height / weekCount > 126

@@ -3,6 +3,7 @@
 import QtQuick
 import QtQuick.Dialogs
 import Design
+import Design.Core
 import CalendarApp.Core
 import "lanes.js" as Lanes
 
@@ -74,7 +75,7 @@ AppWindow {
             Item { width: Tokens.space1; height: 1 }
             Row {
                 anchors.verticalCenter: parent.verticalCenter; spacing: Tokens.space2
-                readonly property date start: Lanes.add(shown.chosenOne, -(shown.chosenOne.getDay() - Qt.locale().firstDayOfWeek + 7) % 7)
+                readonly property date start: Lanes.add(shown.chosenOne, -(shown.chosenOne.getDay() - (Settings.firstDayOfWeek || Qt.locale().firstDayOfWeek) + 7) % 7)
                 function monthName(m) { const t = Qt.locale().standaloneMonthName(m); return t.charAt(0).toUpperCase() + t.slice(1) }
                 TextLabel {
                     id: heading

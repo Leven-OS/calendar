@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import QtQuick
 import Design
+import Design.Core
 import "lanes.js" as Lanes
 
 // Weeks move sideways as a strip
@@ -15,7 +16,7 @@ Item {
     signal write()
     clip: true
     property WeekSheet front: one
-    readonly property date wanted: { const v = small_calendar.chosenOne; return Lanes.add(v, -(v.getDay() - Qt.locale().firstDayOfWeek + 7) % 7) }
+    readonly property date wanted: { const v = small_calendar.chosenOne; return Lanes.add(v, -(v.getDay() - (Settings.firstDayOfWeek || Qt.locale().firstDayOfWeek) + 7) % 7) }
     onWantedChanged: Qt.callLater(turn)
     function turn() {
         const old = front, by = Lanes.between(old.beginning, wanted)
